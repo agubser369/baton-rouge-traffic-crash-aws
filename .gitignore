@@ -1,0 +1,28 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Raw datasets
+*.csv
+*.parquet
+
+# Personal documents
+*.docx
+
+# macOS system files
+.DS_Store
+
+# AWS credentials and secrets
+.aws/
+.env
+.env.*
+credentials
+*.pem
+*.key
+
+# IDE configuration
+.vscode/
