@@ -1,0 +1,14 @@
+{
+    "execution_timestamp_utc": "2026-12-05T01:51:12.672811+00:00",
+    "source_columns": 29,
+    "processed_columns": 28,
+    "source_records": 65527,
+    "processed_records": 64753,
+    "duplicates_removed": 774,
+    "malformed_records": 0,
+    "missing_incident_numbers": 15,
+    "invalid_dates": 0,
+    "invalid_binary_values": 0,
+    "invalid_vehicle_counts": 0,
+    "invalid_coordinates": 0
+}
