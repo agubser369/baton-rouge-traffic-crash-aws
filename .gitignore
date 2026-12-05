@@ -26,3 +26,6 @@ credentials
 
 # IDE configuration
 .vscode/
+
+# Generated AWS Lambda deployment artifacts
+deployment/

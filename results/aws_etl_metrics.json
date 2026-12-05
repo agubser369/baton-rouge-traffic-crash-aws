@@ -1,0 +1,41 @@
+{
+  "execution_environment": "AWS Lambda",
+  "aws_region": "us-east-2",
+  "function_name": "BatonRougeTrafficCrashETL",
+  "runtime": "Python 3.13",
+  "execution_status": "success",
+  "execution_timestamp_utc": "2026-12-05T17:42:37.712967+00:00",
+  "performance": {
+    "duration_ms": 6485.20,
+    "billed_duration_ms": 6821,
+    "initialization_duration_ms": 335.41,
+    "allocated_memory_mb": 1024,
+    "maximum_memory_used_mb": 338,
+    "timeout_seconds": 60
+  },
+  "etl_metrics": {
+    "source_columns": 29,
+    "processed_columns": 28,
+    "source_records": 65527,
+    "processed_records": 64753,
+    "duplicates_removed": 774,
+    "malformed_records": 0,
+    "missing_incident_numbers": 15,
+    "invalid_dates": 0,
+    "invalid_binary_values": 0,
+    "invalid_vehicle_counts": 0,
+    "invalid_coordinates": 0
+  },
+  "storage": {
+    "source_service": "Amazon S3",
+    "destination_service": "Amazon S3",
+    "processed_object_size_mb_approx": 18.9,
+    "storage_class": "Standard",
+    "server_side_encryption": "SSE-S3"
+  },
+  "monitoring": {
+    "service": "Amazon CloudWatch",
+    "execution_logs_verified": true,
+    "log_retention_days": 7
+  }
+}
