@@ -47,15 +47,15 @@ cloud-generated datasets were byte-for-byte equivalent.
 
 ```mermaid
 flowchart TD
-    A[Public Traffic Crash Dataset] --> B[Amazon S3 - Raw Data]
-    B --> C[AWS Lambda - Python ETL]
-    C --> D[Amazon S3 - Processed Data]
-    E[AWS IAM Execution Role] --> C
-    C --> F[Amazon CloudWatch]
-    D -.-> G[AWS Glue Data Catalog]
-    G -.-> H[Amazon Athena]
+    A["Public Traffic<br/>Crash Dataset"] --> B["Amazon S3<br/>Raw Data"]
+    B --> C["AWS Lambda<br/>Python ETL"]
+    C --> D["Amazon S3<br/>Processed Data"]
+    E["AWS IAM<br/>Execution Role"] --> C
+    C --> F["Amazon<br/>CloudWatch"]
+    D -.-> G["AWS Glue<br/>Data Catalog"]
+    G -.-> H["Amazon Athena"]
     D -.-> H
-    H -.-> I[Amazon S3 - Query Results]
+    H -.-> I["Amazon S3<br/>Query Results"]
 ```
 
 Solid arrows represent implemented components.
